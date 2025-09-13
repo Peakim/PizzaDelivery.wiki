@@ -2,5 +2,5 @@ The job of the pizza delivery person is to deliver the pizza to the location of 
 
 
 
+<img width="1536" height="812" alt="PizzaDelivery-showcaseBanner" src="https://github.com/user-attachments/assets/8a569e58-1a0c-4c2f-bd20-0c20ffffe54e" />
 
-<img width="1536" height="1024" alt="PizzaDelivery-showcaseBanner" src="https://github.com/user-attachments/assets/83aaa8c5-1850-4521-a7b0-7c455b8533e6" />
