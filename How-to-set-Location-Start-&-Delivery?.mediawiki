@@ -1,3 +1,7 @@
+
+<img width="1920" height="1017" alt="Delivery1" src="https://github.com/user-attachments/assets/d1613b73-bac4-4120-a3a6-374b8da6ce7d" />
+
+
 How to set delivery locations 1 and 2?
 
 You place a frame item wherever you want to set it and use the commands
